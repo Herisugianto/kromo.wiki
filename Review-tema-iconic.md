@@ -7,4 +7,7 @@ Tema iconic merupakan tema yang sangat simple tampilannya , sehingga tema ini sa
 dan saya sekarang ini masih menggunakan tema yang gratisan dari [tema iconic ](www.jayaherlambang.com) ini .
 dan menurut saya memang sangat bagus , karena loading blog cepat dan sangat responsive di untuk segala jenis device .
 
+kedepannya saua juga akan upgrade ke tema premiumnya , yang berbayar . agar bisa mendapatkan update dari developernya . saya harap dengan memakai tema ini , web saya juga akan lebih mudah nongol di pencarian google . amin .
+
+
  
